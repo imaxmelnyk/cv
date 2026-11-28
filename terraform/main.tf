@@ -5,7 +5,6 @@ terraform {
     region = "us-east-1"
     bucket = "imaxmelnyk-terraform-states"
     key = "terraform-cv.tfstate"
-    dynamodb_table = "terraform-cv-locks"
     use_lockfile = true
   }
 
@@ -40,7 +39,7 @@ resource "aws_amplify_app" "cv" {
   build_spec = file("${path.module}/resources/amplify.yaml")
 
   environment_variables = {
-    "_CUSTOM_IMAGE" = "amplify:al2"
+    "_CUSTOM_IMAGE" = "amplify:al2023"
   }
 
   custom_rule {
@@ -93,3 +92,4 @@ module "subdomain_dns_records" {
   zone_name = var.domain
   raw_record = each.value
 }
+
