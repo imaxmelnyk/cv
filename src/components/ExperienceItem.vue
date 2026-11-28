@@ -14,7 +14,8 @@ defineProps({
   },
   period: {
     type: String,
-    required: true
+    required: false,
+    default: ''
   }
 })
 </script>
@@ -33,7 +34,7 @@ defineProps({
       <div>
         {{ position }}
       </div>
-      <div class="fw-lighter fst-italic text-end">
+      <div v-if="period" class="fw-lighter fst-italic text-end">
         {{ period }}
       </div>
     </div>
