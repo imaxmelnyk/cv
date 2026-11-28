@@ -9,18 +9,20 @@ terraform {
 locals {
   split_raw_record = split(" ", var.raw_record)
 
-  raw_name = local.split_raw_record[0]
+  # Amplify returns FQDNs with a trailing dot, strip it so the checks below
+  # compare clean names.
+  raw_name = trimsuffix(local.split_raw_record[0], ".")
   type     = local.split_raw_record[1]
   content  = local.split_raw_record[2]
 
   # cloudflare_dns_record (v5) requires name to be the full FQDN: the API
   # returns FQDNs, so "@" and bare labels show a diff on every plan.
   # Amplify returns the apex name as empty and other names as a bare label
-  # or a full hostname, so normalise here: empty -> the zone apex, bare
-  # label -> label.zone, full hostname -> as-is.
+  # or a full hostname, so normalise here: empty -> the zone apex, a name
+  # already ending with the zone -> as-is, bare label -> label.zone.
   name = (
     local.raw_name == "" ? var.zone_name :
-    strcontains(local.raw_name, ".") ? local.raw_name :
+    endswith(local.raw_name, var.zone_name) ? local.raw_name :
     "${local.raw_name}.${var.zone_name}"
   )
 }
