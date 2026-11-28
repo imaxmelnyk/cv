@@ -6,10 +6,38 @@ import ExperienceItem from './ExperienceItem.vue';
 <template>
   <Section name="Experience">
     <ExperienceItem 
+      company="Meta"
+      position="Software Engineer"
+      location="Bellevue, United States"
+      period="Jan. 2025 - now">
+
+      <p>
+        <b>Core technologies:</b> C++, Python.
+      </p>
+      <p>
+        <ul>
+          <li>
+            Leading a cross-functional team of 6 on efficiency projects for Ads Storage Infrastructure,
+            delivering over $60M in yearly incremental savings across multiple workstreams at global scale.
+          </li>
+          <li>
+            Online Storage optimizations: utilizing disaggregated flash instead of locally attached flash,
+            extensive use of cache accelerators, optimizing cross-region traffic infrastructure to allow reducing the number of replicas,
+            data placement and organization improvements, and multiple sharding and load balancing optimizations.
+          </li>
+          <li>
+            Batch Storage and Pipelines optimizations: utilizing new compression methods,
+            automatic reaping of old and useless data, automatic downgrading of storage class based on usage patterns and historical reliability,
+            and utilizing faster Spark engines.
+          </li>
+        </ul>
+      </p>
+    </ExperienceItem>
+    <ExperienceItem 
       company="People.ai"
       position="Senior Software Engineer"
-      location="Los Angeles, United States"
-      period="May 2021 - now">
+      location="Pasadena, United States"
+      period="May 2021 - Jan. 2025">
 
       <p>
         <b>Core technologies:</b> Scala, Python, AWS, Spark, Kafka.
@@ -17,8 +45,12 @@ import ExperienceItem from './ExperienceItem.vue';
       <p>
         <ul>
           <li>
+            Led the development and execution of a corporate-wide AI (LLM) gateway,
+            dramatically improving efficiency, security and decision-making across various departments.
+          </li>
+          <li>
             Spearheaded the design and implementation of a BI Connector, resulting in a drastic reduction of time-to-value from 2 weeks to 2 minutes.
-            This innovation was instrumental in attracting new clients, contributing to a boost of over $10 million in annual recurring revenue (ARR).
+            This innovation was instrumental in attracting new clients, contributing to a boost of over $5 million in annual recurring revenue (ARR).
           </li>
           <li>
             Led the design and development of a Public API from the ground up, enabling third-party business partners to integrate with our platform and
@@ -30,7 +62,7 @@ import ExperienceItem from './ExperienceItem.vue';
           </li>
           <li>
             Played a key role in the implementation of the core Slack bot feature,
-            which directly led to the acquisition of a new client worth $2 million in annual recurring revenue (ARR).
+            which directly led to the acquisition of a new client worth $7 million in total contract value (TCV).
           </li>
           <li>
             Successfully optimized applications and Spark infrastructure, achieving an annual cost savings of $60k.
@@ -50,7 +82,7 @@ import ExperienceItem from './ExperienceItem.vue';
       <p>
         <ul>
           <li>
-            Achieved a 47% increase in the accuracy of HD lane attribute detection by implementing cutting-edge computer vision techniques andfine-tuning the algorithm.
+            Achieved a 47% increase in the accuracy of HD lane attribute detection by implementing cutting-edge computer vision techniques and fine-tuning the algorithm.
             This breakthrough advancement significantly improved the user experience and contributed to increased customer satisfaction.
           </li>
           <li>
