@@ -8,8 +8,7 @@ import ExperienceItem from './ExperienceItem.vue';
     <ExperienceItem 
       company="Data-aware Conformance Checking"
       position="Founder & Writer"
-      location="Tartu University"
-      period="May 2019">
+      location="Tartu University">
 
       <p>
         My master thesis topic focuses on the application of process mining techniques to improve the accuracy of conformance checking,
