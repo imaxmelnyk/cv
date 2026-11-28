@@ -17,18 +17,27 @@ import ExperienceItem from './ExperienceItem.vue';
       <p>
         <ul>
           <li>
-            Leading a cross-functional team of 6 on efficiency projects for Ads Storage Infrastructure,
-            delivering over $60M in yearly incremental savings across multiple workstreams at global scale.
+            Leading a cross-functional team of 5 on efficiency projects for Ads Storage Infrastructure,
+            delivering over $100M in yearly incremental savings across multiple workstreams at global scale.
           </li>
           <li>
-            Online Storage optimizations: utilizing disaggregated flash instead of locally attached flash,
-            extensive use of cache accelerators, optimizing cross-region traffic infrastructure to allow reducing the number of replicas,
-            data placement and organization improvements, and multiple sharding and load balancing optimizations.
+            Online Storage optimizations:
+            <ul>
+              <li>Utilizing disaggregated flash instead of locally attached flash.</li>
+              <li>Extensive use of cache accelerators.</li>
+              <li>Optimizing cross-region traffic infrastructure to allow reducing the number of replicas.</li>
+              <li>Data placement and organization improvements.</li>
+              <li>Multiple sharding and load balancing optimizations.</li>
+            </ul>
           </li>
           <li>
-            Batch Storage and Pipelines optimizations: utilizing new compression methods,
-            automatic reaping of old and useless data, automatic downgrading of storage class based on usage patterns and historical reliability,
-            and utilizing faster Spark engines.
+            Batch Storage and Pipelines optimizations:
+            <ul>
+              <li>Utilizing new compression methods.</li>
+              <li>Automatic reaping of old and useless data.</li>
+              <li>Automatic downgrading of storage class based on usage patterns and historical reliability.</li>
+              <li>Utilizing faster Spark engines.</li>
+            </ul>
           </li>
         </ul>
       </p>
