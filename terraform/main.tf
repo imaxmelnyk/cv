@@ -5,7 +5,6 @@ terraform {
     region = "us-east-1"
     bucket = "imaxmelnyk-terraform-states"
     key = "terraform-cv.tfstate"
-    dynamodb_table = "terraform-cv-locks"
     use_lockfile = true
   }
 
@@ -91,3 +90,4 @@ module "subdomain_dns_records" {
   zone_id = var.cloudflare_zone_id
   raw_record = each.value
 }
+
