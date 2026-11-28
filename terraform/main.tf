@@ -17,7 +17,7 @@ terraform {
 
     cloudflare = {
       source = "cloudflare/cloudflare"
-      version = "~> 4.52.5"
+      version = "~> 5.29.0"
     }
   }
 }
@@ -78,6 +78,7 @@ module "certificate_verification_dns_record" {
   source = "./modules/cloudflare_raw_record"
 
   zone_id = var.cloudflare_zone_id
+  zone_name = var.domain
   raw_record = aws_amplify_domain_association.cv.certificate_verification_dns_record
 }
 
@@ -89,5 +90,6 @@ module "subdomain_dns_records" {
   }
 
   zone_id = var.cloudflare_zone_id
+  zone_name = var.domain
   raw_record = each.value
 }
