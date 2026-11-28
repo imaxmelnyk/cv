@@ -1,11 +1,12 @@
 terraform {
-  required_version = ">= 1.3.3"
+  required_version = "~> 1.17.0"
 
   backend "s3" {
     region = "us-east-1"
     bucket = "imaxmelnyk-terraform-states"
     key = "terraform-cv.tfstate"
     dynamodb_table = "terraform-cv-locks"
+    use_lockfile = true
   }
 
   required_providers {
@@ -37,6 +38,10 @@ resource "aws_amplify_app" "cv" {
   repository = "https://github.com/${var.github_repository_name}"
   access_token = var.github_access_token
   build_spec = file("${path.module}/resources/amplify.yaml")
+
+  environment_variables = {
+    "_CUSTOM_IMAGE" = "amplify:al2"
+  }
 
   custom_rule {
     source = "https://www.${var.domain}"
