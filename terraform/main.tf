@@ -39,7 +39,7 @@ resource "aws_amplify_app" "cv" {
   build_spec = file("${path.module}/resources/amplify.yaml")
 
   environment_variables = {
-    "_CUSTOM_IMAGE" = "amplify:al2"
+    "_CUSTOM_IMAGE" = "amplify:al2023"
   }
 
   custom_rule {
