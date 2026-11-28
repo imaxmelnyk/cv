@@ -1,7 +1,7 @@
 <template>
   <div class="container section text-center">
     <h1 class="display-1">
-      <span class="fw-lighter">Maksym</span> <span class="fw-bold">Melnyk</span>
+      <span class="fw-lighter">Max</span> <span class="fw-bold">Melnyk</span>
     </h1>
     <div class="fs-5 text-color-red">Software Engineer</div>
     <div class="fs-6">
@@ -11,7 +11,7 @@
       <span class="mx-3 separator">|</span>
       <span class="contact"><i class="bi bi-github align-baseline"></i> <a class="link-unstyled" href="https://github.com/imaxmelnyk" target="_blank">imaxmelnyk</a></span>
       <span class="mx-3 separator">|</span>
-      <span class="contact"><i class="bi bi-linkedin align-baseline"></i> <a class="link-unstyled" href="https://www.linkedin.com/in/imaxmelnyk" target="_blank">Maksym Melnyk</a></span>
+      <span class="contact"><i class="bi bi-linkedin align-baseline"></i> <a class="link-unstyled" href="https://www.linkedin.com/in/imaxmelnyk" target="_blank">Max Melnyk</a></span>
     </div>
   </div>
 </template>

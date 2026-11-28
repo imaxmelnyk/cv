@@ -120,8 +120,8 @@ import ExperienceItem from './ExperienceItem.vue';
             advanced programming skills, and the ability to collaborate effectively with cross-functional teams.
           </li>
           <li>
-            Conducted extensive research and development of a new conformance-checking algorithm, which was a crucial part of the master thesis.
-            This groundbreaking work involved leveraging cutting-edge machine learning and data analysis techniques to develop a highly accurate and efficient algorithm.
+            Conducted extensive research and development of a new conformance-checking algorithm.
+            This work involved leveraging cutting-edge machine learning and data analysis techniques to develop a highly accurate and efficient algorithm.
             The resulting insights and findings had a significant impact on the field and contributed to advancements in related areas of research.
           </li>
         </ul>
