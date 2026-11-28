@@ -91,4 +91,3 @@ module "subdomain_dns_records" {
   raw_record = each.value
 }
 
-
