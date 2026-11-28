@@ -3,9 +3,6 @@ frontend:
   phases:
     preBuild:
       commands:
-        - nvm install 26
-        - nvm use 26
-        - node --version
         - npm ci
     build:
       commands:
