@@ -30,7 +30,7 @@ defineProps({
         {{ location }}
       </div>
     </div>
-    <div class="d-flex justify-content-between fs-6 text-muted mb-2">
+    <div class="d-flex justify-content-between fs-6 text-body-secondary mb-2">
       <div>
         {{ position }}
       </div>
