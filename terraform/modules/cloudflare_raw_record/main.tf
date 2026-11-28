@@ -34,8 +34,3 @@ resource "cloudflare_dns_record" "dns_record" {
   type    = local.type
   ttl     = 1
 }
-
-moved {
-  from = cloudflare_record.dns_record
-  to   = cloudflare_dns_record.dns_record
-}
