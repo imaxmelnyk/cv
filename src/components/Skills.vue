@@ -8,15 +8,15 @@ import Section from './Section.vue'
       <tbody>
         <tr>
           <th>Programming</th>
-          <td>Scala, Java, Python, AWS, GCP, Spark, Hive, Flink, Kafka, Streams, AMQP, RabbitMQ, Airflow, PostgreSQL, Redshift, ElasticSearch, Presto, Athena, S3.</td>
+          <td>Scala, Java, Python, C++, AWS, GCP, Azure, Spark, Hive, Flink, Kafka, Streams, AMQP, RabbitMQ, Airflow, Change Data Capture (CDC), PostgreSQL, Redis, Memcache, RocksDB, Redshift, ElasticSearch, Presto, Athena, S3.</td>
         </tr>
         <tr>
           <th>Tooling</th>
-          <td>Docker, Kubernetes, Terraform, Prometheus, Grafana, Splunk, SignalFx, CircleCI, Github Actions, Gitlab CI.</td>
+          <td>Docker, Kubernetes, Terraform, Prometheus, Grafana, Splunk, SignalFx, CI/CD, CircleCI, Github Actions, Gitlab CI.</td>
         </tr>
         <tr>
           <th>Expertise</th>
-          <td>Big Data, MapReduce, Parallel Processing, ETL, CI/CD, Cloud computing, Distributed Systems, Microservices, Streams, RESTful APIs, OOP, Functional programming, Unit testing.</td>
+          <td>Big Data, MapReduce, Parallel Processing, ETL, Cloud computing, System Design, Distributed Systems, Microservices, RESTful APIs, gRPC, GraphQL, SQL, NoSQL, OLAP data stores, OOP, Functional programming, Unit testing, AI, LLMs.</td>
         </tr>
       </tbody>
     </table>
