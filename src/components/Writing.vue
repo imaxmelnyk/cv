@@ -11,7 +11,7 @@ import ExperienceItem from './ExperienceItem.vue';
       location="Tartu University">
 
       <p>
-        My master thesis topic focuses on the application of process mining techniques to improve the accuracy of conformance checking,
+        This work focuses on the application of process mining techniques to improve the accuracy of conformance checking,
         particularly by taking into account the data perspective of the process.
       </p>
     </ExperienceItem>
