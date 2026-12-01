@@ -1,4 +1,4 @@
-# Maksym Melnyk CV
+# Max Melnyk CV
 This project is about my CV (resume).
 
 ## Requirements
